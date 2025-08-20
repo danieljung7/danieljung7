@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi! Welcome to my Github 👋
+
+I work as a System on Chip Engineer in Korea. I love using EDA tools to design and verify chips🔥
 
 <!--
 **danieljung7/danieljung7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
